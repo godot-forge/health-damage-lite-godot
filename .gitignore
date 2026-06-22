@@ -1,0 +1,8 @@
+.godot/
+*.import
+*.tmp
+__pycache__/
+*.pyc
+selftest.gd
+selftest.gd.uid
+health-damage-pro.zip
